@@ -43,13 +43,13 @@
         <p>안녕하세요 테스트입니다</p>
     </article>
 
-    <!-- GA4로 koen_1 이벤트 직접 전송 -->
+    <!-- GA4로 koen_1 이벤트 및 라벨 전송 -->
     <script>
       window.addEventListener('load', function() {
-        gtag('event', 'koen_1', {
+        gtag('event', 'article_koen_1', {
           'send_to': 'G-4SWWKQ316W',
           'event_category': 'conversion',
-          'event_label': '코엔삼백초_기사광고_1'
+          'event_label': 'article_koen_1'
         });
       });
     </script>
