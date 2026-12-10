@@ -3,16 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>테스트 페이지</title>
-    
-    <!-- Google tag (gtag.js) - 발급받으신 G-XXXXXXXXXX 측정 ID로 교체하세요 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <title>페이지</title>
+
+    <!-- Google tag (gtag.js) 및 전환 이벤트 추적 코드 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SWWKQ316W"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
-      gtag('config', 'G-XXXXXXXXXX');
+      gtag('config', 'G-4SWWKQ316W');
+
+      gtag('event', 'generate_lead', {
+        'event_category': 'conversion',
+        'event_label': '코엔삼백초_기사광고_1'
+      });
     </script>
 
     <style>
@@ -25,32 +30,20 @@
             padding: 40px 20px;
             background-color: #fff;
         }
-        header {
-            border-bottom: 1px solid #eaeaea;
-            padding-bottom: 20px;
-            margin-bottom: 30px;
-        }
-        h1 {
-            font-size: 2rem;
-            line-height: 1.3;
-            margin-bottom: 10px;
-        }
-        .meta {
-            color: #777;
-            font-size: 0.9rem;
-        }
         article p {
             margin-bottom: 1.4em;
             font-size: 1.05rem;
         }
+        article img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
+            display: block;
+        }
     </style>
 </head>
 <body>
-
-    <header>
-        <h1>테스트</h1>
-        <div class="meta">작성일: 2026년 12월 10일</div>
-    </header>
 
     <article>
         <p>안녕하세요 테스트입니다</p>
