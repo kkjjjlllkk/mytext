@@ -1,24 +1,17 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>페이지</title>
-
-    <!-- Google tag (gtag.js) 및 전환 이벤트 추적 코드 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SWWKQ316W"></script>
+    <!-- Google tag (gtag.js) - 구글 화면 원본 코드 그대로 적용 -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-4SWWKQ316W"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', 'G-4SWWKQ316W');
-
-      gtag('event', 'generate_lead', {
-        'event_category': 'conversion',
-        'event_label': '코엔삼백초_기사광고_1'
-      });
     </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>페이지</title>
 
     <style>
         body {
@@ -48,6 +41,16 @@
     <article>
         <p>안녕하세요 테스트입니다</p>
     </article>
+
+    <!-- 전환 이벤트 전송 코드 -->
+    <script>
+      window.addEventListener('load', function() {
+        gtag('event', 'generate_lead', {
+          'event_category': 'conversion',
+          'event_label': '코엔삼백초_기사광고_1'
+        });
+      });
+    </script>
 
 </body>
 </html>
